@@ -1,8 +1,6 @@
 <div align="center">
 
-# Merhaba, ben Talha 👋
-
-**Mobil ve web uygulamaları geliştiriyorum. İstanbul, Türkiye.**
+<img src="header.svg" alt="Merhaba, ben Talha. Mobil ve web uygulamaları geliştiriyorum." width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-talhamercan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talhamercan)
 [![Huzur](https://img.shields.io/badge/Huzur-huzur.online-2E7D32)](https://huzur.online)

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Merhaba, ben Talha. Mobil ve web uygulamaları geliştiriyorum.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f2a"/>
+      <stop offset="0.55" stop-color="#0f3d3e"/>
+      <stop offset="1" stop-color="#1b5e3b"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ec27e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2ec27e" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3b0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6fe3b0" stop-opacity="0.08"/>
+    </linearGradient>
+    <mask id="moon">
+      <rect width="100" height="100" fill="#fff"/>
+      <circle cx="62" cy="40" r="34" fill="#000"/>
+    </mask>
+    <clipPath id="frame"><rect width="1000" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+
+    <!-- yıldızlar -->
+    <g fill="#fff">
+      <circle cx="90" cy="50" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="210" cy="110" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="330" cy="40" r="2.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="70" r="1.6"><animate attributeName="opacity" values="1;0.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="30" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="95" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="905" cy="140" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="450" cy="150" r="1.3"><animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- hilal (yavaşça sallanır) -->
+    <g transform="translate(830 30)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="6s" repeatCount="indefinite"/>
+        <circle cx="50" cy="50" r="50" fill="#f6d365" mask="url(#moon)"/>
+      </g>
+    </g>
+
+    <!-- başlık -->
+    <text x="60" y="120" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="700" fill="#ffffff">
+      Merhaba, ben Talha
+      <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    </text>
+
+    <!-- dönen alt başlıklar -->
+    <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" fill="#bdf5d9">
+      <text x="62" y="170" opacity="0">Mobil ve web uygulamaları geliştiriyorum
+        <animate attributeName="opacity" values="0;1;1;0;0;0;0" keyTimes="0;0.06;0.30;0.36;0.7;0.9;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="62" y="170" opacity="0">Flutter · Dart · C# · JavaScript · Python
+        <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.33;0.36;0.42;0.63;0.69;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="62" y="170" opacity="0">Şu an: Huzur, günlük ibadet arkadaşın
+        <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.66;0.69;0.72;0.76;0.95;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- imleç -->
+    <rect x="62" y="188" width="38" height="3" rx="1.5" fill="#6fe3b0">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- dalgalar -->
+    <g>
+      <path fill="url(#wave2)" d="M0 250 q125 -34 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V320 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+      <path fill="url(#wave1)" d="M0 268 q125 30 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V320 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>
