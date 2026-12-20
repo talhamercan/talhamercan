@@ -36,6 +36,10 @@ Türkiye'nin 81 ili için namaz vakitleri, kıble pusulası, günlük ayet ve ha
 
 ## 🎓 Devi
 
+<div align="center">
+<img src="devi-card.svg" alt="Devi: yapay zekâ destekli öğrenme uygulaması" width="100%"/>
+</div>
+
 Yapay zekâ destekli bir öğrenme uygulaması: React Native (Expo) ve Firebase ile geliştirdim. Türkçe arayüz, çekirdek akışlarda İngilizce çeviri; mobil uygulama, tanıtım sitesi ve yönetim paneli aynı kod tabanında.
 
 ## 🧪 Huzur'un mühendislik notları

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Devi: yapay zekâ destekli öğrenme uygulaması">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140f2e"/>
+      <stop offset="1" stop-color="#1f2a6b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241b52"/>
+      <stop offset="1" stop-color="#12112b"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c6cff"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c6cff" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7c6cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.35" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#a99bff"/>
+      <stop offset="1" stop-color="#5b49e0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="420" rx="18"/></clipPath>
+    <clipPath id="scr"><rect x="102" y="36" width="206" height="348" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <rect width="1000" height="420" fill="url(#card)"/>
+    <circle cx="200" cy="210" r="260" fill="url(#glow)">
+      <animate attributeName="r" values="240;285;240" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- yıldız tozu -->
+    <g fill="#ffffff">
+      <circle cx="380" cy="40" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="660" cy="60" r="1.4"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="940" cy="40" r="1.8"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="560" cy="400" r="1.5"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- telefon -->
+    <rect x="90" y="24" width="230" height="372" rx="36" fill="#0a0818" stroke="#4b4a8f" stroke-width="3"/>
+    <g clip-path="url(#scr)">
+      <rect x="102" y="36" width="206" height="348" fill="url(#screen)"/>
+      <text x="205" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Yol Haritam</text>
+
+      <!-- ilerleme çubuğu -->
+      <rect x="126" y="96" width="158" height="8" rx="4" fill="#ffffff" fill-opacity="0.12"/>
+      <rect x="126" y="96" width="0" height="8" rx="4" fill="url(#bar)">
+        <animate attributeName="width" values="0;158;158;0" keyTimes="0;0.7;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- yol -->
+      <path d="M170 150 C 170 180, 240 180, 240 210 S 170 240, 170 270" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="3" stroke-dasharray="6 6"/>
+      <path d="M170 150 C 170 180, 240 180, 240 210 S 170 240, 170 270" fill="none" stroke="url(#bar)" stroke-width="3" stroke-dasharray="200" stroke-dashoffset="200">
+        <animate attributeName="stroke-dashoffset" values="200;0;0;200" keyTimes="0;0.7;0.95;1" dur="10s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- düğümler -->
+      <g>
+        <circle cx="170" cy="150" r="13" fill="#2b2760" stroke="#7c6cff" stroke-width="2"/>
+        <circle cx="170" cy="150" r="13" fill="#7c6cff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="10s" repeatCount="indefinite"/></circle>
+        <circle cx="240" cy="210" r="13" fill="#2b2760" stroke="#7c6cff" stroke-width="2"/>
+        <circle cx="240" cy="210" r="13" fill="#7c6cff"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.35;0.95;1" dur="10s" repeatCount="indefinite"/></circle>
+        <circle cx="170" cy="270" r="13" fill="#2b2760" stroke="#7c6cff" stroke-width="2"/>
+        <circle cx="170" cy="270" r="13" fill="#38bdf8"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.55;0.68;0.95;1" dur="10s" repeatCount="indefinite"/></circle>
+        <!-- aktif düğüm halkası -->
+        <circle cx="170" cy="270" r="13" fill="none" stroke="#38bdf8" stroke-width="2">
+          <animate attributeName="r" values="13;24" dur="1.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- yapay zekâ mesaj balonu -->
+      <rect x="120" y="310" width="170" height="48" rx="16" fill="#ffffff" fill-opacity="0.1"/>
+      <circle cx="146" cy="334" r="10" fill="url(#core)"/>
+      <text x="146" y="338" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">AI</text>
+      <g fill="#cfc9ff">
+        <circle cx="190" cy="334" r="4"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" begin="0s" repeatCount="indefinite"/></circle>
+        <circle cx="206" cy="334" r="4"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+        <circle cx="222" cy="334" r="4"><animate attributeName="opacity" values="0.25;1;0.25" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <rect x="175" y="30" width="60" height="8" rx="4" fill="#0a0818"/>
+    <text x="205" y="414" text-anchor="middle" font-size="10" fill="#8a88c4">örnek görünüm</text>
+
+    <!-- sağ taraf -->
+    <text x="390" y="92" font-size="46" font-weight="700" fill="#ffffff">Devi</text>
+    <text x="392" y="124" font-size="19" fill="#cfc9ff">Yapay zekâ destekli öğrenme</text>
+
+    <g font-size="17" fill="#f0eeff">
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="156" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#7c6cff" stroke-opacity="0.7"/>
+        <text x="410" y="180">Kişisel yol haritası</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="204" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#7c6cff" stroke-opacity="0.7"/>
+        <text x="410" y="228">Yapay zekâ ile soru çözümü</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="252" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#7c6cff" stroke-opacity="0.7"/>
+        <text x="410" y="276">Kendi materyalinle çalış</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.9s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="300" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#7c6cff" stroke-opacity="0.7"/>
+        <text x="410" y="324">İlerleme takibi</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="2.4s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="348" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#7c6cff" stroke-opacity="0.7"/>
+        <text x="410" y="372">Türkçe · English</text>
+      </g>
+    </g>
+
+    <!-- yörünge animasyonu -->
+    <g transform="translate(820 230)">
+      <circle r="100" fill="none" stroke="#7c6cff" stroke-opacity="0.25" stroke-width="2">
+        <animate attributeName="r" values="100;108;100" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="78" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <circle r="50" fill="url(#core)">
+        <animate attributeName="r" values="50;54;50" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">AI</text>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+        <circle cx="78" cy="0" r="8" fill="#38bdf8"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+        <circle cx="0" cy="-100" r="7" fill="#a99bff"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="11s" repeatCount="indefinite"/>
+        <circle cx="100" cy="0" r="5" fill="#f6d365"/>
+      </g>
+      <text y="132" text-anchor="middle" font-size="14" fill="#cfc9ff">Öğren · Çalış · İlerle</text>
+    </g>
+  </g>
+</svg>
