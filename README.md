@@ -59,15 +59,6 @@ Kod kapalı kaynak; burada yalnızca yaklaşımı özetliyorum.
 
 </details>
 
-<details>
-<summary><b>Yol haritası (kısa)</b></summary>
-
-- Daha fazla dilde içerik ve kaynaklı bilgi sayfaları
-- Ev ekranı widget'ları ve daha zengin hatırlatıcılar
-- Erişilebilirlik iyileştirmeleri
-
-</details>
-
 ## 📂 Diğer çalışmalar
 
 | Proje | Teknoloji | Açıklama |
