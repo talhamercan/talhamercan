@@ -18,8 +18,8 @@
 
 | Alan | Neler |
 | --- | --- |
-| 📱 **Mobil** | Flutter ile iOS ve Android uygulamaları, çoklu dil desteği (TR, EN, AR, ID), App Store yayın süreci |
-| 🗄️ **Arka uç** | Supabase (PostgreSQL, satır bazlı güvenlik kuralları, Edge Functions), C# ile servisler |
+| 📱 **Mobil** | Flutter ve React Native (Expo) ile iOS ve Android uygulamaları, çoklu dil desteği (TR, EN, AR, ID), App Store yayın süreci |
+| 🗄️ **Arka uç** | Supabase (PostgreSQL, satır bazlı güvenlik kuralları, Edge Functions), Firebase (Functions, Firestore), C# ile servisler |
 | 🌐 **Web** | Hızlı statik siteler, SEO ve yapılandırılmış veri, Vercel ile yayın |
 | ✅ **Kalite ve yayın** | Otomatik testler, GitHub Actions ile CI, sürüm ve build yönetimi |
 | 🔐 **Gizlilik ve uyum** | KVKK aydınlatma ve açık rıza akışları, gizlilik politikası, mağaza gizlilik beyanları |
@@ -33,6 +33,10 @@
 Türkiye'nin 81 ili için namaz vakitleri, kıble pusulası, günlük ayet ve hadis ile ibadet takibini bir araya getiren mobil uygulama.
 
 📱 [App Store'dan indir](https://apps.apple.com/app/id6760314977) · 🌐 [huzur.online](https://huzur.online)
+
+## 🎓 Devi
+
+Yapay zekâ destekli bir öğrenme uygulaması: React Native (Expo) ve Firebase ile geliştirdim. Türkçe arayüz, çekirdek akışlarda İngilizce çeviri; mobil uygulama, tanıtım sitesi ve yönetim paneli aynı kod tabanında.
 
 ## 🧪 Huzur'un mühendislik notları
 
@@ -72,7 +76,7 @@ Kod kapalı kaynak; burada yalnızca yaklaşımı özetliyorum.
 
 ## 🛠️ Teknolojiler
 
-<img src="tech-marquee.svg" alt="Flutter, Dart, C#, JavaScript, Python, Supabase" width="100%"/>
+<img src="tech-marquee.svg" alt="Flutter, Dart, C#, JavaScript, Python, Supabase, React Native, Firebase" width="100%"/>
 
 ---
 
@@ -89,6 +93,8 @@ Hi, I'm Talha, based in Istanbul. I build mobile apps end to end: UI, backend, t
 - **Web:** fast static sites, SEO and structured data, Vercel
 - **Quality and release:** automated tests, GitHub Actions CI, versioning
 - **Privacy and compliance:** consent flows, privacy policies, store privacy disclosures
+
+**Also: Devi**, an AI-assisted learning app built with React Native (Expo) and Firebase.
 
 **Featured: Huzur**, a mobile app for prayer times across all 81 Turkish provinces, a qibla compass, a daily verse and hadith, and worship tracking. 📱 [App Store](https://apps.apple.com/app/id6760314977) · 🌐 [huzur.online](https://huzur.online)
 
