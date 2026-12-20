@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="1000" height="140" role="img" aria-label="Uğradığın için teşekkürler">
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ec27e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0f3d3e" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fe3b0" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#0b1f2a" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="140" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="140" fill="#0b1f2a"/>
+    <path fill="url(#w2)" d="M0 60 q125 -40 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V160 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path fill="url(#w1)" d="M0 82 q125 36 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V160 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <text x="500" y="106" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" fill="#e8fff3">
+      Uğradığın için teşekkürler · Thanks for stopping by
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>

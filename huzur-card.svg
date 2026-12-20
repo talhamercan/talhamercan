@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Huzur uygulaması: namaz vakitleri, kıble pusulası, günlük ayet ve hadis, ibadet takibi">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f2a"/>
+      <stop offset="1" stop-color="#12392f"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f3d3e"/>
+      <stop offset="1" stop-color="#0b1f2a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ec27e" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2ec27e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="420" rx="18"/></clipPath>
+    <clipPath id="scr"><rect x="102" y="36" width="206" height="348" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <rect width="1000" height="420" fill="url(#card)"/>
+    <circle cx="200" cy="210" r="260" fill="url(#glow)">
+      <animate attributeName="r" values="240;280;240" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- telefon -->
+    <rect x="90" y="24" width="230" height="372" rx="36" fill="#070d12" stroke="#2f4a55" stroke-width="3"/>
+    <g clip-path="url(#scr)">
+      <rect x="102" y="36" width="206" height="348" fill="url(#screen)"/>
+      <text x="205" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Namaz Vakitleri</text>
+      <text x="205" y="98" text-anchor="middle" font-size="12" fill="#8fd9b6">İstanbul</text>
+
+      <!-- sıradaki vakti gösteren çubuk -->
+      <rect x="114" y="118" width="182" height="36" rx="10" fill="#2ec27e" opacity="0.28">
+        <animate attributeName="y" calcMode="discrete" dur="12s" repeatCount="indefinite"
+                 values="118;158;198;238;278;318" keyTimes="0;0.1667;0.3333;0.5;0.6667;0.8333"/>
+      </rect>
+
+      <g font-size="15" fill="#e8fff3">
+        <text x="130" y="142">İmsak</text>   <text x="282" y="142" text-anchor="end">05:42</text>
+        <text x="130" y="182">Güneş</text>   <text x="282" y="182" text-anchor="end">07:18</text>
+        <text x="130" y="222">Öğle</text>    <text x="282" y="222" text-anchor="end">12:30</text>
+        <text x="130" y="262">İkindi</text>  <text x="282" y="262" text-anchor="end">15:02</text>
+        <text x="130" y="302">Akşam</text>   <text x="282" y="302" text-anchor="end">17:41</text>
+        <text x="130" y="342">Yatsı</text>   <text x="282" y="342" text-anchor="end">19:08</text>
+      </g>
+    </g>
+    <rect x="175" y="30" width="60" height="8" rx="4" fill="#070d12"/>
+    <text x="205" y="414" text-anchor="middle" font-size="10" fill="#6b8f87">örnek görünüm</text>
+
+    <!-- sağ taraf -->
+    <text x="390" y="92" font-size="46" font-weight="700" fill="#ffffff">Huzur</text>
+    <text x="392" y="124" font-size="19" fill="#bdf5d9">Günlük ibadet arkadaşın</text>
+
+    <g font-size="17" fill="#e8fff3">
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="156" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#2ec27e" stroke-opacity="0.6"/>
+        <text x="410" y="180">81 il namaz vakti</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="204" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#2ec27e" stroke-opacity="0.6"/>
+        <text x="410" y="228">Kıble pusulası</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="252" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#2ec27e" stroke-opacity="0.6"/>
+        <text x="410" y="276">Günlük ayet ve hadis</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.9s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="300" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#2ec27e" stroke-opacity="0.6"/>
+        <text x="410" y="324">İbadet takibi</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="2.4s" dur="0.6s" fill="freeze"/>
+        <rect x="390" y="348" width="250" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#2ec27e" stroke-opacity="0.6"/>
+        <text x="410" y="372">TR · EN · AR · ID</text>
+      </g>
+    </g>
+
+    <!-- kıble pusulası -->
+    <g transform="translate(820 230)">
+      <circle r="92" fill="none" stroke="#2ec27e" stroke-opacity="0.25" stroke-width="2">
+        <animate attributeName="r" values="92;100;92" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="78" fill="#0b1f2a" stroke="#6fe3b0" stroke-width="3"/>
+      <g stroke="#6fe3b0" stroke-width="2">
+        <line y1="-78" y2="-66"/><line y1="78" y2="66"/><line x1="-78" x2="-66"/><line x1="78" x2="66"/>
+      </g>
+      <text y="-48" text-anchor="middle" font-size="13" fill="#bdf5d9">K</text>
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+                          values="-25;18;-8;12;-25" keyTimes="0;0.3;0.55;0.8;1" dur="8s" repeatCount="indefinite"/>
+        <polygon points="0,-58 9,0 -9,0" fill="#f6d365"/>
+        <polygon points="0,58 9,0 -9,0" fill="#4a6a63"/>
+      </g>
+      <circle r="6" fill="#ffffff"/>
+      <text y="118" text-anchor="middle" font-size="14" fill="#bdf5d9">Kıble</text>
+    </g>
+  </g>
+</svg>
