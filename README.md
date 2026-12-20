@@ -34,6 +34,40 @@ Türkiye'nin 81 ili için namaz vakitleri, kıble pusulası, günlük ayet ve ha
 
 📱 [App Store'dan indir](https://apps.apple.com/app/id6760314977) · 🌐 [huzur.online](https://huzur.online)
 
+## 🧪 Huzur'un mühendislik notları
+
+Kod kapalı kaynak; burada yalnızca yaklaşımı özetliyorum.
+
+<details>
+<summary><b>Mimari ve kalite</b></summary>
+
+- **Katmanlı, özellik bazlı yapı:** Her özellik kendi içinde veri, alan ve sunum katmanlarına ayrılır; durum yönetimi BLoC ile yapılır.
+- **Önce yerel veri:** Namaz vakitleri ve ibadet kayıtları cihazda çalışır; internet yokken de kullanılabilir. Buluta eşitleme isteğe bağlıdır.
+- **4 dil, sağdan sola yazım dahil:** Türkçe, İngilizce, Arapça ve Endonezce. Arayüz, RTL ve küçük ekranlarda otomatik testlerle denenir.
+- **2.800'ün üzerinde otomatik test** ve her gönderimde çalışan CI.
+- **Sürüm disiplini:** Her build numaralı, tekrarlanabilir bir betikle üretilir; yapılandırma kaynak koda gömülmez.
+
+</details>
+
+<details>
+<summary><b>Gizlilik ve güvenlik yaklaşımı</b></summary>
+
+- **Tasarımdan gizlilik:** Buluta eşitleme ve duyuru bildirimleri varsayılan olarak kapalıdır; kullanıcı ayrı ayrı açık rıza verir, istediği an geri çeker.
+- **Rıza kaydı:** Hangi metnin hangi sürümüne ne zaman onay verildiği kayıt altındadır.
+- **Yetki ayrımı:** Yönetim işlemleri sunucuda doğrulanır; istemciye güvenilmez.
+- **Mağaza uyumu:** Hesap silme, satın almayı geri yükleme ve gizlilik beyanları baştan tasarlanır.
+
+</details>
+
+<details>
+<summary><b>Yol haritası (kısa)</b></summary>
+
+- Daha fazla dilde içerik ve kaynaklı bilgi sayfaları
+- Ev ekranı widget'ları ve daha zengin hatırlatıcılar
+- Erişilebilirlik iyileştirmeleri
+
+</details>
+
 ## 📂 Diğer çalışmalar
 
 | Proje | Teknoloji | Açıklama |
