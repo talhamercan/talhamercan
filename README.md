@@ -26,6 +26,16 @@ Türkiye'nin 81 ili için namaz vakitleri, kıble pusulası, günlük ayet ve ha
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
 
+## 🐍 Katkı yılanı
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/talhamercan/talhamercan/output/github-snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/talhamercan/talhamercan/output/github-snake-light.svg">
+  <img alt="Katkı takvimimde dolaşan yılan" src="https://raw.githubusercontent.com/talhamercan/talhamercan/output/github-snake.svg">
+</picture>
+</div>
+
 ---
 
 <div align="center">
